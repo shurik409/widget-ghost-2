@@ -7,44 +7,23 @@
     "js-base64": "^2.5.1",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "react-scripts": "5.0.1",
     "react-vis": "^1.11.7",
     "vis": "^4.21.0-EOL",
     "express": "^4.22.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "start": "vite",
+    "build": "vite build",
+    "test": "vitest run --passWithNoTests",
     "serve": "node server.js"
   },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "overrides": {
-    "websocket-driver@>=0.6 <0.8.0": "0.8.0",
-    "webpack-dev-server@4.15.2": {
-      "webpack-dev-middleware": "7.4.6"
-    },
-    "jsonpath": {
-      "underscore": "1.13.8"
-    }
-  },
-  "proxy": "http://localhost:3001",
   "devDependencies": {
-    "ajv": "^8.18.0"
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2",
+    "jsdom": "^31.3.0"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }
 }
